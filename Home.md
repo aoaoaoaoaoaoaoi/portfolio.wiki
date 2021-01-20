@@ -1,5 +1,5 @@
 ## 環境
-elm 0.19.1 + [elm-live](https://github.com/wking-io/elm-live)
+elm 0.19.1 + [elm-live](https://github.com/wking-io/elm-live) 4.0.2
 
 ## [elm-live](https://github.com/wking-io/elm-live)の使用
 ReadMeに書いてあることをそのまま実行する
