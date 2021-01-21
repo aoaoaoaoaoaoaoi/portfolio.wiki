@@ -21,7 +21,7 @@ Google Material Iconsを使用した<br>
 [Material Icons Guide](https://google.github.io/material-design-icons/)<br>
 [Icons](https://material.io/resources/icons/?icon=account_circle&style=baseline)<br>
 <br>
-疑似属性での使用方法
+疑似属性での使用方法<br>
 [Google Material Iconsを疑似要素（before/after）に文字コードを指定して使う](https://yamatonamiki.com/blog/196/)
 
 ## 参考
