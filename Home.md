@@ -7,8 +7,8 @@ ReadMeに書いてあることをそのまま実行する
 2. ```elm-live src/Main.elm --open```
 
 2のコマンドでelm-liveコマンドがないと言われたが、パスが通っていなかった<br>
-以下のようにパスを指定したりして解決する
-```.\node_modules\.bin\elm-live src/Main.elm --open```
+以下のようにパスを指定したりして解決する<br>
+```.\node_modules\.bin\elm-live src\Main.elm --open```
 
 ## 参考
 [エンジニアでポートフォリオ作りました](https://qiita.com/turmericN/items/76559f0b70983469e7c7)<br>
