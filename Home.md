@@ -1,3 +1,6 @@
+# 現在の起動コマンド
+```.\node_modules\.bin\elm-live src\Main.elm --start-page=main.html -- --output=elm.js```
+
 ## 環境
 elm 0.19.1 + [elm-live](https://github.com/wking-io/elm-live) 4.0.2
 
