@@ -27,7 +27,7 @@ Google Material Iconsを使用した<br>
 疑似属性での使用方法<br>
 [Google Material Iconsを疑似要素（before/after）に文字コードを指定して使う](https://yamatonamiki.com/blog/196/)
 
-##競技プログラミングのレート取得
+## 競技プログラミングのレート取得
 以下を使用した<br>
 [Kyopro-Ratings](https://github.com/algon-320/Kyopro-Ratings)
 
